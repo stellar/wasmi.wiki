@@ -1,0 +1,30 @@
+Soroban-wasmi is a fork of wasmi, used in the Soroban Environment. Read more about it at https://soroban.stellar.org.
+
+## Versioning
+
+The soroban-wasmi crate is a fork of wasmi, and uses a unique versioning scheme when published to clearly communicate what version of wasmi the release is forked from, as well as linearly track releases made off of that fork point.
+
+All releases should be assigned a name using the following scheme:
+
+```
+[wasmi version]-soroban[n]
+```
+
+where:
+- `wasmi version` is the exact version of wasmi that the release was forked from.
+- `n` an incrementing number indicating the nth soroban-wasmi release forked from the above `wasmi version`.
+
+For example:
+
+## Update and Release Process
+
+1. Create a new branch based on an upstream wasmi branch, named `soroban-wasmi-v[wasmi version]`. e.g. `soroban-wasmi-v0.16`
+2. Change the default branch of the repo to the new branch.
+3. Rebase on-top of the new branch any changes from prior releases that should be carried forward.
+4. Make any new changes atop of the branch.
+5. Update the version in the file `crates/wasmi/Cargo.toml` using the versioning scheme above. e.g. `0.16.0-soroban2`
+5. Create a new [GitHub Release](https://github.com/stellar/wasmi/releases/new?tag=v0.16.0-soroban2&title=0.16.0-soroban2), and:
+   1. Name the release the version without a `v` prefix. e.g. `0.16.0-soroban2`
+   2. Set the tag to the version with a `v` prefix. e.g. `v0.16.0-soroban2`
+   3. Click the `Generate release notes` button.
+   4. Click the `Publish release` button.
