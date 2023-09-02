@@ -1,4 +1,8 @@
-Soroban-wasmi is a fork of wasmi, used in the Soroban Environment. Read more about it at https://soroban.stellar.org.
+Soroban-wasmi is a fork of wasmi, used in the Soroban Environment.
+
+Read more about Soroban at https://soroban.stellar.org.
+
+Read more about Wasmi at https://paritytech.github.io/wasmi.
 
 ## Versioning
 
